@@ -127,7 +127,7 @@ void loop() {
 ```
 ## Output:
 
-img width="849" height="578" alt="image" src="https://github.com/user-attachments/assets/010ea83d-f308-45f9-9289-21c1b08c9acc" />
+<img width="849" height="578" alt="image" src="https://github.com/user-attachments/assets/010ea83d-f308-45f9-9289-21c1b08c9acc" />
 
 ## Result
 
